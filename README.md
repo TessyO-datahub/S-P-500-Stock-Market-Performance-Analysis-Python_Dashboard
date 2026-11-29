@@ -4,7 +4,7 @@
 This project analyzes historical S&P 500 stock market data from 2014 to 2017 to uncover trends in stock performance, returns, volatility, and trading activity. An interactive dashboard was developed using Python and Dash to support stock investigations and business decision-making.
 
 
-![Avg_Daily_Closing](Avg_daily_closing_price_dashboard)  
+![Avg_Daily_Closing](Avg_daily_closing_price_dashboard.png)  
 
 ## Project Files
 
