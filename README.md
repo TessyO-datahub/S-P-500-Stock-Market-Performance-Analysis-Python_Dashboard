@@ -27,15 +27,27 @@ The project aimed to answer the following business questions:
 - How does trading activity differ across selected stock symbols?
 
 ## Tools & Technologies
-- Python in VS Code
-- Numpy
-- Pandas
-- Matplotlib
-- Seaborn
-- Openpyxl
-- Plotly 
-- Dash - app.py
-- Jupyter Notebook
+Python in VS Code | NumPy | Pandas | Matplotlib | Seaborn | Openpyxl | Plotly | Dash - app.py | Jupyter Notebook
+
+## Skills Demonstrated
+
+### Data Analytics Skills
+Data Quality Assessment | Data Cleaning and Preparation | Feature Engineering | Data Validation | Exploratory Data Analysis (EDA) | Statistical Analysis | Trend Analysis | Time Series Analysis | Business Intelligence Reporting | Dashboard Validation 
+
+### Python Skills
+Python Programming | Pandas Data Manipulation | NumPy Data Processing | Datetime Processing | Data Aggregation and Transformation | Data Visualization
+
+### Financial Analytics Skills
+Stock Market Analysis | Investment Performance Analysis | Return Analysis | Volatility Analysis | Trading Volume Analysis | Liquidity Assessment | Market Trend Analysis | Comparative Stock Analysis | Risk Assessment
+
+### Data Visualization Skills
+Plotly Express | Interactive Data Visualization | KPI Design | Dashboard Design | Financial Data Visualization | Data Storytelling 
+
+### Dashboard Development Skills
+Dash Framework | Interactive Dashboard Development | Callback Functions | Dynamic Filtering | Multi-Page Dashboard Design
+
+### Business Skills
+Business Problem Solving | Business Insight Generation | Executive Reporting | Stakeholder-Focused Analysis
 
 ## Methodology
 [Methodology_S&P_Stock_Market_Performance_Analysis](Methodology_S&P_Stock_Market_Performance_Analysis.pdf)
@@ -90,10 +102,11 @@ The project aimed to answer the following business questions:
 - Volume vs Price Movement
 
 ## Key Insights
-- High stock prices do not necessarily correspond to the highest returns.
-- Trading volume and stock performance are not always directly related.
-- Volatility varies significantly across stocks, highlighting differences in investment risk.
-- Certain stocks delivered strong growth despite lower trading activity.
+- PCLN recorded the highest closing price
+- NVDA generated the strongest investment returns
+- BAC recorded the highest trading volume
+- CHK produced the weakest returns and exhibited the highest level of volatility
+- The results also showed that strong stock performance is not necessarily associated with high trading activity, as NVDA achieved exceptional returns despite comparatively lower trading volumes.
 
 ## Project Outcomes
 - Cleaned and prepared stock market data for analysis.
