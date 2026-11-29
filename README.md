@@ -11,7 +11,6 @@ This project analyzes historical S&P 500 stock market data from 2014 to 2017 to 
 - [Executive_Report_S&P_Stock_Market_Performance_Analysis](/Executive_Report_S&P_Stock_Market_Performance_Analysis.pdf)
 - [Methodology_S&P_Stock_Market_Performance_Analysis](Methodology_S&P_Stock_Market_Performance_Analysis.pdf)
 - [S&P_Stock_Market_Performance_Notebook](/stock_market_analysis_notebook.zip)
-- [Dashboard_Script](/dashboard_script.txt)
 
   
 ## Objectives
